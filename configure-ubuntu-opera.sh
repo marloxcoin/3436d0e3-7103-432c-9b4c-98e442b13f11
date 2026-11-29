@@ -7,7 +7,7 @@ user=devuser
 home="/home/$user"
 apt-get update
 printf '%s\n' 'lightdm shared/default-x-display-manager select lightdm' | debconf-set-selections
-apt-get install -y --no-install-recommends xfce4 xfce4-terminal lightdm dbus-x11 xserver-xorg-core xserver-xorg-input-libinput xserver-xorg-video-vmware xauth desktop-file-utils network-manager fonts-liberation ca-certificates curl gnupg xdg-utils ufw virtualbox-guest-utils virtualbox-guest-x11
+apt-get install -y --no-install-recommends xfce4 xfce4-terminal lightdm lightdm-gtk-greeter dbus-x11 xserver-xorg-core xserver-xorg-input-libinput xserver-xorg-video-vmware xauth desktop-file-utils network-manager fonts-liberation ca-certificates curl gnupg xdg-utils ufw virtualbox-guest-utils virtualbox-guest-x11
 systemctl enable lightdm NetworkManager
 systemctl set-default graphical.target
 systemctl enable --now virtualbox-guest-utils
