@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/prepare-opera.ps1
+!/prepare-cloud-opera.ps1
+!/install-ubuntu-opera.ps1
+!/configure-ubuntu-opera.sh
+!/show-vm-login.ps1
+!/wait-ubuntu-opera.ps1
+!/ubuntu-lightweight-user-data
